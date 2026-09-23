@@ -1,0 +1,54 @@
+# Vacuum Cleaner Agent
+# Rooms: A <-> B <-> C
+
+rooms = {
+    "A": "Dirty",
+    "B": "Dirty",
+    "C": "Dirty"
+}
+
+location = "B"
+
+
+def all_clean():
+    return all(status == "Clean" for status in rooms.values())
+
+
+while not all_clean():
+
+    print("\nCurrent location:", location)
+    print("Rooms:", rooms)
+
+    # Clean current room
+    if rooms[location] == "Dirty":
+        print("Action: Suck")
+        rooms[location] = "Clean"
+
+    else:
+        # Move left or right
+        if location == "A":
+            print("Action: Move Right")
+            location = "B"
+
+        elif location == "B":
+            # Choose a direction
+            direction = input("Move Left or Right? ").lower()
+
+            if direction == "left":
+                print("Action: Move Left")
+                location = "A"
+
+            elif direction == "right":
+                print("Action: Move Right")
+                location = "C"
+
+            else:
+                print("Invalid direction")
+
+        elif location == "C":
+            print("Action: Move Left")
+            location = "B"
+
+
+print("\nAll rooms are clean!")
+print("Final state:", rooms)
