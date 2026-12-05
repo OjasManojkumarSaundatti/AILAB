@@ -1,0 +1,53 @@
+USN: 1WA24CS196
+
+Game Tree Structure:
+
+             A (MAX)
+            /       \
+       B (MIN)     C (MIN)
+       /    \       /    \
+   D (MAX) E (MAX) F (MAX) G (MAX)
+    / \     / \    / \     / \
+   10  9   14 18   5  4   50  3
+
+Starting Alpha-Beta Pruning...
+
+Exploring MAX node A (depth=0), alpha=-inf, beta=inf
+--> Exploring child B of A
+  Exploring MIN node B (depth=1), alpha=-inf, beta=inf
+  --> Exploring child D of B
+    Exploring MAX node D (depth=2), alpha=-inf, beta=inf
+    --> Exploring child L1 of D
+      Reached leaf L1 with value 10
+    Updated MAX node D: value=10, alpha=10, beta=inf
+    --> Exploring child L2 of D
+      Reached leaf L2 with value 9
+    Updated MAX node D: value=10, alpha=10, beta=inf
+  Updated MIN node B: value=10, alpha=-inf, beta=10
+  --> Exploring child E of B
+    Exploring MAX node E (depth=2), alpha=-inf, beta=10
+    --> Exploring child L3 of E
+      Reached leaf L3 with value 14
+    Updated MAX node E: value=14, alpha=14, beta=10
+    !!! Pruning at MAX node E (beta=10 <= alpha=14)
+    !!! Pruned subtree: L4
+  Updated MIN node B: value=10, alpha=-inf, beta=10
+Updated MAX node A: value=10, alpha=10, beta=inf
+--> Exploring child C of A
+  Exploring MIN node C (depth=1), alpha=10, beta=inf
+  --> Exploring child F of C
+    Exploring MAX node F (depth=2), alpha=10, beta=inf
+    --> Exploring child L5 of F
+      Reached leaf L5 with value 5
+    Updated MAX node F: value=5, alpha=10, beta=inf
+    --> Exploring child L6 of F
+      Reached leaf L6 with value 4
+    Updated MAX node F: value=5, alpha=10, beta=inf
+  Updated MIN node C: value=5, alpha=10, beta=5
+  !!! Pruning at MIN node C (beta=5 <= alpha=10)
+  !!! Pruned subtree: G
+Updated MAX node A: value=10, alpha=10, beta=inf
+
+--------------------------------
+Best achievable value at root (A): 10
+--------------------------------

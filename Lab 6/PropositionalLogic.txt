@@ -1,0 +1,54 @@
+1WA24CS196
+
+Knowledge Base:
+Q -> P
+P -> NOT Q
+Q OR R
+
+Checking KB entails R:
+
+Truth Table:
+-----------------------------------
+P       Q       R       KB      Query
+-----------------------------------
+F       F       F       F       F
+F       F       T       T       T
+F       T       F       F       F
+F       T       T       F       T
+T       F       F       F       F
+T       F       T       T       T
+T       T       F       F       F
+T       T       T       F       T
+Result: True
+
+Checking KB entails R -> P:
+
+Truth Table:
+-----------------------------------
+P       Q       R       KB      Query
+-----------------------------------
+F       F       F       F       T
+F       F       T       T       F
+F       T       F       F       T
+F       T       T       F       F
+T       F       F       F       T
+T       F       T       T       T
+T       T       F       F       T
+T       T       T       F       T
+Result: False
+
+Checking KB entails Q -> R:
+
+Truth Table:
+-----------------------------------
+P       Q       R       KB      Query
+-----------------------------------
+F       F       F       F       T
+F       F       T       T       T
+F       T       F       F       F
+F       T       T       F       T
+T       F       F       F       T
+T       F       T       T       T
+T       T       F       F       F
+T       T       T       F       T
+Result: True

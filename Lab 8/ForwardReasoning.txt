@@ -1,0 +1,69 @@
+1WA24CS206
+
+=== Initial Knowledge Base Facts ===
+- American(Robert)
+- Enemy(A, America)
+- Missile(t1)
+- Owns(A, t1)
+
+=== Forward Chaining Derivations ===
+Derived: Sells(Robert, t1, A) by rule R_sells_by_robert with substitution {'p': 'Robert', 'q': 't1', 'r': 'A'}
+Derived: Weapon(t1) by rule R_missile_weapon with substitution {'x': 't1'}
+Derived: Hostile(A) by rule R_enemy_hostile with substitution {'x': 'A'}
+Derived: Criminal(Robert) by rule R_crime with substitution {'p': 'Robert', 'q': 't1', 'r': 'A'}
+
+=== Knowledge Base Facts after Forward Chaining ===
+- American(Robert)
+- Enemy(A, America)
+- Missile(t1)
+- Owns(A, t1)
+- Sells(Robert, t1, A)
+- Weapon(t1)
+- Hostile(A)
+- Criminal(Robert)
+
+=== Derivation Steps ===
+
+Step 1: rule R_sells_by_robert
+  substitution: {'p': 'Robert', 'q': 't1', 'r': 'A'}
+  premises used:
+  - American(Robert)
+  - Missile(t1)
+  - Owns(A, t1)
+  derived: Sells(Robert, t1, A)
+
+Step 2: rule R_missile_weapon
+  substitution: {'x': 't1'}
+  premises used:
+  - Missile(t1)
+  derived: Weapon(t1)
+
+Step 3: rule R_enemy_hostile
+  substitution: {'x': 'A'}
+  premises used:
+  - Enemy(A, America)
+  derived: Hostile(A)
+
+Step 4: rule R_crime
+  substitution: {'p': 'Robert', 'q': 't1', 'r': 'A'}
+  premises used:
+  - American(Robert)
+  - Weapon(t1)
+  - Sells(Robert, t1, A)
+  - Hostile(A)
+  derived: Criminal(Robert)
+
+=== Query Result ===
+Query 'Criminal(Robert)' is TRUE (derived)
+
+Proof tree for query 'Criminal(Robert)':
+- Criminal(Robert) [derived by: R_crime]
+  - American(Robert)
+  - Weapon(t1) [derived by: R_missile_weapon]
+    - Missile(t1)
+  - Sells(Robert, t1, A) [derived by: R_sells_by_robert]
+    - American(Robert)
+    - Missile(t1)
+    - Owns(A, t1)
+  - Hostile(A) [derived by: R_enemy_hostile]
+    - Enemy(A, America)

@@ -1,0 +1,2244 @@
+USN: 1WA24CS196
+Current board: [5, 3, 3, 3, 6, 7, 2, 8]
+Current cost: 8
+Temperature: 99.0
+
+Current board: [5, 3, 3, 3, 2, 7, 2, 8]
+Current cost: 8
+Temperature: 98.01
+
+Current board: [5, 3, 3, 3, 2, 1, 2, 8]
+Current cost: 10
+Temperature: 97.0299
+
+Current board: [5, 3, 3, 1, 2, 1, 2, 8]
+Current cost: 9
+Temperature: 96.0596
+
+Current board: [5, 3, 3, 1, 2, 5, 2, 8]
+Current cost: 7
+Temperature: 95.099
+
+Current board: [5, 3, 3, 1, 4, 5, 2, 8]
+Current cost: 7
+Temperature: 94.148
+
+Current board: [5, 3, 3, 1, 4, 5, 2, 6]
+Current cost: 6
+Temperature: 93.2065
+
+Current board: [5, 3, 3, 1, 4, 2, 2, 6]
+Current cost: 5
+Temperature: 92.2745
+
+Current board: [5, 3, 4, 1, 4, 2, 2, 6]
+Current cost: 5
+Temperature: 91.3517
+
+Current board: [5, 3, 4, 1, 5, 2, 2, 6]
+Current cost: 4
+Temperature: 90.4382
+
+Current board: [5, 3, 4, 1, 5, 2, 6, 6]
+Current cost: 4
+Temperature: 89.5338
+
+Current board: [5, 3, 4, 1, 3, 2, 6, 6]
+Current cost: 6
+Temperature: 88.6385
+
+Current board: [5, 3, 4, 1, 3, 4, 6, 6]
+Current cost: 8
+Temperature: 87.7521
+
+Current board: [5, 7, 4, 1, 3, 4, 6, 6]
+Current cost: 5
+Temperature: 86.8746
+
+Current board: [5, 7, 4, 1, 3, 6, 6, 6]
+Current cost: 4
+Temperature: 86.0058
+
+Current board: [5, 7, 4, 1, 3, 7, 6, 6]
+Current cost: 5
+Temperature: 85.1458
+
+Current board: [5, 7, 4, 1, 3, 7, 3, 6]
+Current cost: 4
+Temperature: 84.2943
+
+Current board: [5, 7, 4, 1, 3, 7, 5, 6]
+Current cost: 6
+Temperature: 83.4514
+
+Current board: [5, 2, 4, 1, 3, 7, 5, 6]
+Current cost: 5
+Temperature: 82.6169
+
+Current board: [8, 2, 4, 1, 3, 7, 5, 6]
+Current cost: 4
+Temperature: 81.7907
+
+Current board: [8, 2, 4, 1, 3, 7, 5, 8]
+Current cost: 4
+Temperature: 80.9728
+
+Current board: [8, 2, 4, 1, 3, 7, 5, 4]
+Current cost: 4
+Temperature: 80.1631
+
+Current board: [8, 2, 4, 1, 8, 7, 5, 4]
+Current cost: 5
+Temperature: 79.3614
+
+Current board: [5, 2, 4, 1, 8, 7, 5, 4]
+Current cost: 5
+Temperature: 78.5678
+
+Current board: [5, 2, 4, 1, 8, 5, 5, 4]
+Current cost: 5
+Temperature: 77.7821
+
+Current board: [3, 2, 4, 1, 8, 5, 5, 4]
+Current cost: 4
+Temperature: 77.0043
+
+Current board: [3, 2, 4, 1, 8, 5, 5, 6]
+Current cost: 3
+Temperature: 76.2343
+
+Current board: [3, 4, 4, 1, 8, 5, 5, 6]
+Current cost: 4
+Temperature: 75.4719
+
+Current board: [3, 4, 4, 8, 8, 5, 5, 6]
+Current cost: 6
+Temperature: 74.7172
+
+Current board: [3, 4, 4, 2, 8, 5, 5, 6]
+Current cost: 7
+Temperature: 73.97
+
+Current board: [6, 4, 4, 2, 8, 5, 5, 6]
+Current cost: 8
+Temperature: 73.2303
+
+Current board: [6, 4, 4, 2, 7, 5, 5, 6]
+Current cost: 10
+Temperature: 72.498
+
+Current board: [6, 4, 7, 2, 7, 5, 5, 6]
+Current cost: 9
+Temperature: 71.7731
+
+Current board: [6, 4, 7, 2, 7, 5, 7, 6]
+Current cost: 8
+Temperature: 71.0553
+
+Current board: [6, 4, 7, 2, 7, 5, 3, 6]
+Current cost: 6
+Temperature: 70.3448
+
+Current board: [6, 4, 7, 2, 8, 5, 3, 6]
+Current cost: 4
+Temperature: 69.6413
+
+Current board: [7, 4, 7, 2, 8, 5, 3, 6]
+Current cost: 4
+Temperature: 68.9449
+
+Current board: [7, 4, 7, 2, 8, 5, 2, 6]
+Current cost: 4
+Temperature: 68.2555
+
+Current board: [7, 4, 7, 2, 8, 5, 1, 6]
+Current cost: 4
+Temperature: 67.5729
+
+Current board: [7, 4, 7, 2, 8, 5, 1, 4]
+Current cost: 4
+Temperature: 66.8972
+
+Current board: [7, 4, 4, 2, 8, 5, 1, 4]
+Current cost: 5
+Temperature: 66.2282
+
+Current board: [7, 4, 4, 2, 8, 5, 7, 4]
+Current cost: 5
+Temperature: 65.5659
+
+Current board: [7, 4, 4, 2, 8, 5, 7, 2]
+Current cost: 4
+Temperature: 64.9103
+
+Current board: [7, 4, 4, 2, 8, 5, 1, 2]
+Current cost: 5
+Temperature: 64.2612
+
+Current board: [7, 4, 4, 4, 8, 5, 1, 2]
+Current cost: 7
+Temperature: 63.6185
+
+Current board: [7, 4, 4, 4, 8, 3, 1, 2]
+Current cost: 7
+Temperature: 62.9824
+
+Current board: [7, 4, 4, 4, 8, 3, 8, 2]
+Current cost: 6
+Temperature: 62.3525
+
+Current board: [7, 4, 4, 4, 8, 3, 5, 2]
+Current cost: 4
+Temperature: 61.729
+
+Current board: [7, 4, 1, 4, 8, 3, 5, 2]
+Current cost: 3
+Temperature: 61.1117
+
+Current board: [7, 4, 1, 4, 5, 3, 5, 2]
+Current cost: 6
+Temperature: 60.5006
+
+Current board: [7, 4, 1, 4, 5, 3, 6, 2]
+Current cost: 4
+Temperature: 59.8956
+
+Current board: [7, 4, 1, 4, 5, 3, 8, 2]
+Current cost: 4
+Temperature: 59.2966
+
+Current board: [7, 4, 8, 4, 5, 3, 8, 2]
+Current cost: 5
+Temperature: 58.7037
+
+Current board: [7, 4, 4, 4, 5, 3, 8, 2]
+Current cost: 7
+Temperature: 58.1166
+
+Current board: [7, 4, 4, 4, 5, 3, 5, 2]
+Current cost: 7
+Temperature: 57.5355
+
+Current board: [7, 1, 4, 4, 5, 3, 5, 2]
+Current cost: 5
+Temperature: 56.9601
+
+Current board: [7, 1, 2, 4, 5, 3, 5, 2]
+Current cost: 6
+Temperature: 56.3905
+
+Current board: [7, 1, 2, 4, 5, 3, 7, 2]
+Current cost: 8
+Temperature: 55.8266
+
+Current board: [7, 1, 2, 4, 4, 3, 7, 2]
+Current cost: 9
+Temperature: 55.2683
+
+Current board: [7, 6, 2, 4, 4, 3, 7, 2]
+Current cost: 9
+Temperature: 54.7157
+
+Current board: [7, 6, 2, 4, 4, 3, 7, 1]
+Current cost: 10
+Temperature: 54.1685
+
+Current board: [7, 6, 2, 4, 4, 3, 3, 1]
+Current cost: 9
+Temperature: 53.6268
+
+Current board: [7, 6, 2, 6, 4, 3, 3, 1]
+Current cost: 8
+Temperature: 53.0906
+
+Current board: [7, 6, 2, 6, 4, 3, 2, 1]
+Current cost: 10
+Temperature: 52.5596
+
+Current board: [7, 6, 1, 6, 4, 3, 2, 1]
+Current cost: 9
+Temperature: 52.0341
+
+Current board: [7, 6, 1, 6, 4, 3, 2, 1]
+Current cost: 9
+Temperature: 51.5137
+
+Current board: [7, 6, 1, 6, 4, 4, 2, 1]
+Current cost: 9
+Temperature: 50.9986
+
+Current board: [7, 6, 1, 6, 4, 3, 2, 1]
+Current cost: 9
+Temperature: 50.4886
+
+Current board: [7, 6, 1, 6, 4, 2, 2, 1]
+Current cost: 9
+Temperature: 49.9837
+
+Current board: [7, 6, 1, 6, 1, 2, 2, 1]
+Current cost: 10
+Temperature: 49.4839
+
+Current board: [7, 6, 1, 3, 1, 2, 2, 1]
+Current cost: 9
+Temperature: 48.989
+
+Current board: [7, 6, 1, 3, 3, 2, 2, 1]
+Current cost: 11
+Temperature: 48.4991
+
+Current board: [7, 6, 1, 3, 3, 2, 2, 4]
+Current cost: 10
+Temperature: 48.0141
+
+Current board: [7, 6, 1, 3, 3, 2, 8, 4]
+Current cost: 9
+Temperature: 47.534
+
+Current board: [7, 6, 1, 3, 3, 5, 8, 4]
+Current cost: 6
+Temperature: 47.0587
+
+Current board: [7, 6, 5, 3, 3, 5, 8, 4]
+Current cost: 9
+Temperature: 46.5881
+
+Current board: [7, 3, 5, 3, 3, 5, 8, 4]
+Current cost: 9
+Temperature: 46.1222
+
+Current board: [8, 3, 5, 3, 3, 5, 8, 4]
+Current cost: 8
+Temperature: 45.661
+
+Current board: [8, 3, 5, 3, 3, 1, 8, 4]
+Current cost: 7
+Temperature: 45.2044
+
+Current board: [8, 3, 5, 3, 2, 1, 8, 4]
+Current cost: 6
+Temperature: 44.7523
+
+Current board: [8, 3, 5, 3, 2, 2, 8, 4]
+Current cost: 7
+Temperature: 44.3048
+
+Current board: [8, 7, 5, 3, 2, 2, 8, 4]
+Current cost: 6
+Temperature: 43.8618
+
+Current board: [8, 7, 5, 1, 2, 2, 8, 4]
+Current cost: 6
+Temperature: 43.4231
+
+Current board: [8, 7, 5, 1, 2, 2, 1, 4]
+Current cost: 8
+Temperature: 42.9889
+
+Current board: [8, 7, 5, 1, 2, 2, 1, 3]
+Current cost: 7
+Temperature: 42.559
+
+Current board: [8, 7, 5, 1, 2, 2, 6, 3]
+Current cost: 4
+Temperature: 42.1334
+
+Current board: [8, 7, 5, 1, 7, 2, 6, 3]
+Current cost: 4
+Temperature: 41.7121
+
+Current board: [8, 1, 5, 1, 7, 2, 6, 3]
+Current cost: 4
+Temperature: 41.295
+
+Current board: [8, 1, 5, 1, 7, 8, 6, 3]
+Current cost: 6
+Temperature: 40.882
+
+Current board: [8, 1, 5, 1, 4, 8, 6, 3]
+Current cost: 7
+Temperature: 40.4732
+
+Current board: [8, 1, 5, 2, 4, 8, 6, 3]
+Current cost: 6
+Temperature: 40.0685
+
+Current board: [5, 1, 5, 2, 4, 8, 6, 3]
+Current cost: 6
+Temperature: 39.6678
+
+Current board: [5, 1, 5, 2, 4, 8, 6, 4]
+Current cost: 7
+Temperature: 39.2711
+
+Current board: [5, 1, 5, 2, 4, 6, 6, 4]
+Current cost: 8
+Temperature: 38.8784
+
+Current board: [5, 1, 5, 1, 4, 6, 6, 4]
+Current cost: 8
+Temperature: 38.4896
+
+Current board: [5, 1, 5, 7, 4, 6, 6, 4]
+Current cost: 7
+Temperature: 38.1047
+
+Current board: [5, 1, 5, 7, 4, 6, 6, 5]
+Current cost: 8
+Temperature: 37.7237
+
+Current board: [5, 1, 5, 7, 4, 4, 6, 5]
+Current cost: 8
+Temperature: 37.3464
+
+Current board: [3, 1, 5, 7, 4, 4, 6, 5]
+Current cost: 7
+Temperature: 36.973
+
+Current board: [3, 1, 5, 4, 4, 4, 6, 5]
+Current cost: 10
+Temperature: 36.6032
+
+Current board: [3, 1, 5, 3, 4, 4, 6, 5]
+Current cost: 11
+Temperature: 36.2372
+
+Current board: [3, 1, 5, 3, 2, 4, 6, 5]
+Current cost: 9
+Temperature: 35.8748
+
+Current board: [1, 1, 5, 3, 2, 4, 6, 5]
+Current cost: 8
+Temperature: 35.5161
+
+Current board: [1, 1, 5, 3, 2, 6, 6, 5]
+Current cost: 10
+Temperature: 35.1609
+
+Current board: [1, 1, 6, 3, 2, 6, 6, 5]
+Current cost: 11
+Temperature: 34.8093
+
+Current board: [1, 1, 6, 3, 2, 6, 7, 5]
+Current cost: 8
+Temperature: 34.4612
+
+Current board: [1, 3, 6, 3, 2, 6, 7, 5]
+Current cost: 7
+Temperature: 34.1166
+
+Current board: [1, 3, 6, 3, 2, 8, 7, 5]
+Current cost: 5
+Temperature: 33.7754
+
+Current board: [1, 3, 6, 3, 2, 7, 7, 5]
+Current cost: 7
+Temperature: 33.4377
+
+Current board: [1, 3, 6, 6, 2, 7, 7, 5]
+Current cost: 6
+Temperature: 33.1033
+
+Current board: [1, 3, 6, 6, 2, 1, 7, 5]
+Current cost: 5
+Temperature: 32.7723
+
+Current board: [8, 3, 6, 6, 2, 1, 7, 5]
+Current cost: 4
+Temperature: 32.4446
+
+Current board: [8, 3, 6, 6, 2, 1, 2, 5]
+Current cost: 8
+Temperature: 32.1201
+
+Current board: [8, 6, 6, 6, 2, 1, 2, 5]
+Current cost: 10
+Temperature: 31.7989
+
+Current board: [8, 6, 6, 6, 2, 2, 2, 5]
+Current cost: 11
+Temperature: 31.4809
+
+Current board: [6, 6, 6, 6, 2, 2, 2, 5]
+Current cost: 13
+Temperature: 31.1661
+
+Current board: [6, 6, 6, 6, 5, 2, 2, 5]
+Current cost: 11
+Temperature: 30.8544
+
+Current board: [6, 6, 6, 6, 5, 2, 4, 5]
+Current cost: 10
+Temperature: 30.5459
+
+Current board: [6, 1, 6, 6, 5, 2, 4, 5]
+Current cost: 6
+Temperature: 30.2404
+
+Current board: [6, 1, 6, 1, 5, 2, 4, 5]
+Current cost: 6
+Temperature: 29.938
+
+Current board: [6, 1, 6, 1, 5, 8, 4, 5]
+Current cost: 6
+Temperature: 29.6387
+
+Current board: [6, 1, 6, 7, 5, 8, 4, 5]
+Current cost: 5
+Temperature: 29.3423
+
+Current board: [6, 1, 2, 7, 5, 8, 4, 5]
+Current cost: 4
+Temperature: 29.0488
+
+Current board: [6, 1, 2, 7, 5, 3, 4, 5]
+Current cost: 6
+Temperature: 28.7584
+
+Current board: [6, 1, 8, 7, 5, 3, 4, 5]
+Current cost: 8
+Temperature: 28.4708
+
+Current board: [6, 3, 8, 7, 5, 3, 4, 5]
+Current cost: 9
+Temperature: 28.1861
+
+Current board: [6, 3, 7, 7, 5, 3, 4, 5]
+Current cost: 8
+Temperature: 27.9042
+
+Current board: [6, 3, 3, 7, 5, 3, 4, 5]
+Current cost: 9
+Temperature: 27.6252
+
+Current board: [6, 3, 3, 7, 1, 3, 4, 5]
+Current cost: 8
+Temperature: 27.3489
+
+Current board: [6, 3, 3, 7, 1, 3, 2, 5]
+Current cost: 6
+Temperature: 27.0754
+
+Current board: [7, 3, 3, 7, 1, 3, 2, 5]
+Current cost: 7
+Temperature: 26.8047
+
+Current board: [7, 4, 3, 7, 1, 3, 2, 5]
+Current cost: 7
+Temperature: 26.5366
+
+Current board: [2, 4, 3, 7, 1, 3, 2, 5]
+Current cost: 7
+Temperature: 26.2713
+
+Current board: [2, 4, 3, 7, 6, 3, 2, 5]
+Current cost: 7
+Temperature: 26.0085
+
+Current board: [2, 4, 3, 7, 6, 3, 2, 5]
+Current cost: 7
+Temperature: 25.7485
+
+Current board: [2, 4, 3, 4, 6, 3, 2, 5]
+Current cost: 8
+Temperature: 25.491
+
+Current board: [2, 5, 3, 4, 6, 3, 2, 5]
+Current cost: 7
+Temperature: 25.2361
+
+Current board: [2, 8, 3, 4, 6, 3, 2, 5]
+Current cost: 6
+Temperature: 24.9837
+
+Current board: [2, 2, 3, 4, 6, 3, 2, 5]
+Current cost: 10
+Temperature: 24.7339
+
+Current board: [2, 2, 3, 4, 4, 3, 2, 5]
+Current cost: 12
+Temperature: 24.4865
+
+Current board: [2, 2, 3, 4, 4, 3, 1, 5]
+Current cost: 9
+Temperature: 24.2417
+
+Current board: [2, 2, 3, 4, 4, 5, 1, 5]
+Current cost: 8
+Temperature: 23.9992
+
+Current board: [2, 2, 3, 4, 4, 8, 1, 5]
+Current cost: 6
+Temperature: 23.7593
+
+Current board: [2, 2, 3, 4, 4, 6, 1, 5]
+Current cost: 9
+Temperature: 23.5217
+
+Current board: [2, 2, 3, 4, 7, 6, 1, 5]
+Current cost: 9
+Temperature: 23.2864
+
+Current board: [2, 2, 3, 4, 7, 2, 1, 5]
+Current cost: 9
+Temperature: 23.0536
+
+Current board: [2, 2, 3, 4, 8, 2, 1, 5]
+Current cost: 10
+Temperature: 22.823
+
+Current board: [2, 2, 3, 4, 8, 8, 1, 5]
+Current cost: 7
+Temperature: 22.5948
+
+Current board: [2, 2, 3, 4, 8, 7, 1, 5]
+Current cost: 9
+Temperature: 22.3689
+
+Current board: [2, 2, 3, 4, 8, 7, 6, 5]
+Current cost: 11
+Temperature: 22.1452
+
+Current board: [2, 2, 8, 4, 8, 7, 6, 5]
+Current cost: 10
+Temperature: 21.9237
+
+Current board: [3, 2, 8, 4, 8, 7, 6, 5]
+Current cost: 9
+Temperature: 21.7045
+
+Current board: [3, 2, 8, 4, 8, 7, 6, 7]
+Current cost: 8
+Temperature: 21.4874
+
+Current board: [3, 5, 8, 4, 8, 7, 6, 7]
+Current cost: 7
+Temperature: 21.2726
+
+Current board: [3, 7, 8, 4, 8, 7, 6, 7]
+Current cost: 9
+Temperature: 21.0598
+
+Current board: [3, 7, 8, 4, 5, 7, 6, 7]
+Current cost: 7
+Temperature: 20.8492
+
+Current board: [3, 7, 8, 4, 5, 7, 6, 1]
+Current cost: 5
+Temperature: 20.6408
+
+Current board: [3, 1, 8, 4, 5, 7, 6, 1]
+Current cost: 4
+Temperature: 20.4343
+
+Current board: [4, 1, 8, 4, 5, 7, 6, 1]
+Current cost: 5
+Temperature: 20.23
+
+Current board: [4, 1, 8, 4, 5, 7, 6, 8]
+Current cost: 7
+Temperature: 20.0277
+
+Current board: [4, 1, 8, 4, 5, 7, 6, 2]
+Current cost: 5
+Temperature: 19.8274
+
+Current board: [3, 1, 8, 4, 5, 7, 6, 2]
+Current cost: 4
+Temperature: 19.6292
+
+Current board: [3, 1, 8, 4, 5, 4, 6, 2]
+Current cost: 6
+Temperature: 19.4329
+
+Current board: [3, 1, 8, 6, 5, 4, 6, 2]
+Current cost: 9
+Temperature: 19.2385
+
+Current board: [7, 1, 8, 6, 5, 4, 6, 2]
+Current cost: 8
+Temperature: 19.0461
+
+Current board: [7, 1, 8, 3, 5, 4, 6, 2]
+Current cost: 6
+Temperature: 18.8557
+
+Current board: [7, 1, 8, 3, 5, 4, 6, 6]
+Current cost: 6
+Temperature: 18.6671
+
+Current board: [7, 1, 8, 3, 5, 4, 6, 2]
+Current cost: 6
+Temperature: 18.4805
+
+Current board: [3, 1, 8, 3, 5, 4, 6, 2]
+Current cost: 7
+Temperature: 18.2957
+
+Current board: [3, 1, 8, 3, 5, 4, 1, 2]
+Current cost: 7
+Temperature: 18.1127
+
+Current board: [3, 1, 8, 8, 5, 4, 1, 2]
+Current cost: 6
+Temperature: 17.9316
+
+Current board: [2, 1, 8, 8, 5, 4, 1, 2]
+Current cost: 8
+Temperature: 17.7523
+
+Current board: [2, 1, 8, 8, 5, 6, 1, 2]
+Current cost: 8
+Temperature: 17.5747
+
+Current board: [2, 1, 6, 8, 5, 6, 1, 2]
+Current cost: 8
+Temperature: 17.399
+
+Current board: [2, 1, 6, 8, 5, 6, 3, 2]
+Current cost: 8
+Temperature: 17.225
+
+Current board: [2, 1, 6, 8, 5, 6, 3, 6]
+Current cost: 7
+Temperature: 17.0527
+
+Current board: [2, 1, 4, 8, 5, 6, 3, 6]
+Current cost: 6
+Temperature: 16.8822
+
+Current board: [2, 1, 4, 8, 5, 6, 8, 6]
+Current cost: 8
+Temperature: 16.7134
+
+Current board: [2, 1, 4, 8, 7, 6, 8, 6]
+Current cost: 9
+Temperature: 16.5463
+
+Current board: [1, 1, 4, 8, 7, 6, 8, 6]
+Current cost: 8
+Temperature: 16.3808
+
+Current board: [1, 1, 3, 8, 7, 6, 8, 6]
+Current cost: 9
+Temperature: 16.217
+
+Current board: [1, 1, 2, 8, 7, 6, 8, 6]
+Current cost: 8
+Temperature: 16.0548
+
+Current board: [1, 1, 2, 8, 3, 6, 8, 6]
+Current cost: 7
+Temperature: 15.8943
+
+Current board: [1, 1, 2, 8, 3, 6, 7, 6]
+Current cost: 9
+Temperature: 15.7353
+
+Current board: [1, 1, 2, 8, 3, 6, 5, 6]
+Current cost: 10
+Temperature: 15.578
+
+Current board: [1, 1, 7, 8, 3, 6, 5, 6]
+Current cost: 10
+Temperature: 15.4222
+
+Current board: [1, 1, 7, 8, 3, 6, 5, 3]
+Current cost: 8
+Temperature: 15.268
+
+Current board: [1, 5, 7, 8, 3, 6, 5, 3]
+Current cost: 8
+Temperature: 15.1153
+
+Current board: [1, 5, 7, 8, 3, 6, 7, 3]
+Current cost: 7
+Temperature: 14.9641
+
+Current board: [1, 5, 7, 8, 3, 6, 7, 3]
+Current cost: 7
+Temperature: 14.8145
+
+Current board: [1, 5, 7, 8, 3, 6, 7, 6]
+Current cost: 9
+Temperature: 14.6664
+
+Current board: [1, 5, 7, 8, 3, 6, 3, 6]
+Current cost: 7
+Temperature: 14.5197
+
+Current board: [1, 5, 7, 8, 3, 4, 3, 6]
+Current cost: 8
+Temperature: 14.3745
+
+Current board: [1, 5, 7, 8, 3, 4, 3, 4]
+Current cost: 9
+Temperature: 14.2307
+
+Current board: [1, 5, 7, 8, 3, 6, 3, 4]
+Current cost: 8
+Temperature: 14.0884
+
+Current board: [1, 5, 7, 8, 3, 6, 3, 6]
+Current cost: 7
+Temperature: 13.9476
+
+Current board: [1, 4, 7, 8, 3, 6, 3, 6]
+Current cost: 7
+Temperature: 13.8081
+
+Current board: [1, 4, 7, 8, 3, 6, 6, 6]
+Current cost: 7
+Temperature: 13.67
+
+Current board: [1, 4, 7, 8, 6, 6, 6, 6]
+Current cost: 9
+Temperature: 13.5333
+
+Current board: [1, 4, 7, 8, 6, 6, 5, 6]
+Current cost: 9
+Temperature: 13.398
+
+Current board: [1, 4, 7, 8, 6, 4, 5, 6]
+Current cost: 8
+Temperature: 13.264
+
+Current board: [1, 4, 7, 8, 6, 4, 6, 6]
+Current cost: 7
+Temperature: 13.1313
+
+Current board: [1, 4, 7, 8, 1, 4, 6, 6]
+Current cost: 7
+Temperature: 13.0
+
+Current board: [1, 4, 7, 8, 1, 1, 6, 6]
+Current cost: 6
+Temperature: 12.87
+
+Current board: [1, 4, 4, 8, 1, 1, 6, 6]
+Current cost: 7
+Temperature: 12.7413
+
+Current board: [1, 3, 4, 8, 1, 1, 6, 6]
+Current cost: 6
+Temperature: 12.6139
+
+Current board: [1, 3, 4, 7, 1, 1, 6, 6]
+Current cost: 6
+Temperature: 12.4878
+
+Current board: [1, 3, 4, 7, 1, 1, 6, 4]
+Current cost: 7
+Temperature: 12.3629
+
+Current board: [1, 3, 4, 7, 1, 5, 6, 4]
+Current cost: 6
+Temperature: 12.2393
+
+Current board: [1, 3, 4, 8, 1, 5, 6, 4]
+Current cost: 6
+Temperature: 12.1169
+
+Current board: [1, 1, 4, 8, 1, 5, 6, 4]
+Current cost: 9
+Temperature: 11.9957
+
+Current board: [2, 1, 4, 8, 1, 5, 6, 4]
+Current cost: 9
+Temperature: 11.8758
+
+Current board: [2, 1, 4, 8, 1, 5, 1, 4]
+Current cost: 9
+Temperature: 11.757
+
+Current board: [2, 1, 4, 8, 5, 5, 1, 4]
+Current cost: 7
+Temperature: 11.6394
+
+Current board: [6, 1, 4, 8, 5, 5, 1, 4]
+Current cost: 6
+Temperature: 11.523
+
+Current board: [6, 1, 4, 8, 5, 5, 1, 4]
+Current cost: 6
+Temperature: 11.4078
+
+Current board: [6, 1, 4, 8, 5, 5, 1, 4]
+Current cost: 6
+Temperature: 11.2937
+
+Current board: [6, 1, 4, 8, 5, 5, 8, 4]
+Current cost: 7
+Temperature: 11.1808
+
+Current board: [6, 1, 4, 8, 1, 5, 8, 4]
+Current cost: 8
+Temperature: 11.069
+
+Current board: [6, 5, 4, 8, 1, 5, 8, 4]
+Current cost: 9
+Temperature: 10.9583
+
+Current board: [6, 5, 4, 8, 7, 5, 8, 4]
+Current cost: 10
+Temperature: 10.8487
+
+Current board: [6, 5, 4, 8, 7, 5, 6, 4]
+Current cost: 10
+Temperature: 10.7402
+
+Current board: [4, 5, 4, 8, 7, 5, 6, 4]
+Current cost: 10
+Temperature: 10.6328
+
+Current board: [4, 5, 4, 8, 7, 5, 6, 1]
+Current cost: 6
+Temperature: 10.5265
+
+Current board: [4, 5, 6, 8, 7, 5, 6, 1]
+Current cost: 8
+Temperature: 10.4212
+
+Current board: [4, 5, 6, 8, 3, 5, 6, 1]
+Current cost: 7
+Temperature: 10.317
+
+Current board: [6, 5, 6, 8, 3, 5, 6, 1]
+Current cost: 8
+Temperature: 10.2138
+
+Current board: [6, 5, 6, 8, 7, 5, 6, 1]
+Current cost: 9
+Temperature: 10.1117
+
+Current board: [6, 5, 6, 8, 5, 5, 6, 1]
+Current cost: 10
+Temperature: 10.0106
+
+Current board: [6, 5, 6, 5, 5, 5, 6, 1]
+Current cost: 15
+Temperature: 9.9105
+
+Current board: [6, 5, 4, 5, 5, 5, 6, 1]
+Current cost: 13
+Temperature: 9.8114
+
+Current board: [6, 5, 4, 5, 2, 5, 6, 1]
+Current cost: 13
+Temperature: 9.7133
+
+Current board: [6, 5, 4, 5, 5, 5, 6, 1]
+Current cost: 13
+Temperature: 9.6161
+
+Current board: [6, 3, 4, 5, 5, 5, 6, 1]
+Current cost: 10
+Temperature: 9.52
+
+Current board: [6, 8, 4, 5, 5, 5, 6, 1]
+Current cost: 9
+Temperature: 9.4248
+
+Current board: [7, 8, 4, 5, 5, 5, 6, 1]
+Current cost: 8
+Temperature: 9.3305
+
+Current board: [7, 8, 4, 2, 5, 5, 6, 1]
+Current cost: 4
+Temperature: 9.2372
+
+Current board: [7, 8, 4, 2, 5, 3, 6, 1]
+Current cost: 3
+Temperature: 9.1448
+
+Current board: [7, 8, 4, 5, 5, 3, 6, 1]
+Current cost: 7
+Temperature: 9.0534
+
+Current board: [7, 8, 4, 5, 5, 3, 6, 1]
+Current cost: 7
+Temperature: 8.9629
+
+Current board: [7, 8, 4, 5, 8, 3, 6, 1]
+Current cost: 7
+Temperature: 8.8732
+
+Current board: [3, 8, 4, 5, 8, 3, 6, 1]
+Current cost: 7
+Temperature: 8.7845
+
+Current board: [7, 8, 4, 5, 8, 3, 6, 1]
+Current cost: 7
+Temperature: 8.6967
+
+Current board: [7, 8, 4, 5, 7, 3, 6, 1]
+Current cost: 6
+Temperature: 8.6097
+
+Current board: [7, 8, 4, 5, 7, 3, 6, 8]
+Current cost: 5
+Temperature: 8.5236
+
+Current board: [7, 8, 4, 7, 7, 3, 6, 8]
+Current cost: 5
+Temperature: 8.4384
+
+Current board: [7, 1, 4, 7, 7, 3, 6, 8]
+Current cost: 4
+Temperature: 8.354
+
+Current board: [7, 1, 4, 7, 7, 3, 7, 8]
+Current cost: 7
+Temperature: 8.2704
+
+Current board: [5, 1, 4, 7, 7, 3, 7, 8]
+Current cost: 4
+Temperature: 8.1877
+
+Current board: [5, 1, 4, 7, 7, 8, 7, 8]
+Current cost: 7
+Temperature: 8.1059
+
+Current board: [5, 1, 4, 7, 7, 8, 1, 8]
+Current cost: 4
+Temperature: 8.0248
+
+Current board: [5, 1, 4, 7, 7, 8, 1, 3]
+Current cost: 4
+Temperature: 7.9445
+
+Current board: [5, 1, 4, 6, 7, 8, 1, 3]
+Current cost: 4
+Temperature: 7.8651
+
+Current board: [5, 1, 4, 6, 7, 8, 8, 3]
+Current cost: 5
+Temperature: 7.7864
+
+Current board: [7, 1, 4, 6, 7, 8, 8, 3]
+Current cost: 6
+Temperature: 7.7086
+
+Current board: [7, 1, 8, 6, 7, 8, 8, 3]
+Current cost: 8
+Temperature: 7.6315
+
+Current board: [7, 1, 8, 6, 7, 8, 8, 8]
+Current cost: 10
+Temperature: 7.5552
+
+Current board: [7, 1, 8, 6, 7, 8, 7, 8]
+Current cost: 11
+Temperature: 7.4796
+
+Current board: [7, 1, 8, 6, 7, 4, 7, 8]
+Current cost: 7
+Temperature: 7.4048
+
+Current board: [7, 1, 8, 6, 7, 4, 2, 8]
+Current cost: 4
+Temperature: 7.3308
+
+Current board: [7, 1, 8, 6, 7, 2, 2, 8]
+Current cost: 5
+Temperature: 7.2575
+
+Current board: [7, 1, 8, 6, 7, 7, 2, 8]
+Current cost: 5
+Temperature: 7.1849
+
+Current board: [7, 1, 8, 6, 7, 7, 2, 8]
+Current cost: 5
+Temperature: 7.1131
+
+Current board: [7, 1, 8, 6, 7, 7, 2, 2]
+Current cost: 6
+Temperature: 7.0419
+
+Current board: [7, 1, 8, 6, 7, 7, 2, 6]
+Current cost: 5
+Temperature: 6.9715
+
+Current board: [7, 2, 8, 6, 7, 7, 2, 6]
+Current cost: 6
+Temperature: 6.9018
+
+Current board: [7, 2, 8, 6, 7, 7, 2, 3]
+Current cost: 7
+Temperature: 6.8328
+
+Current board: [7, 2, 8, 6, 7, 7, 7, 3]
+Current cost: 9
+Temperature: 6.7644
+
+Current board: [7, 2, 8, 6, 7, 7, 7, 6]
+Current cost: 10
+Temperature: 6.6968
+
+Current board: [7, 2, 8, 5, 7, 7, 7, 6]
+Current cost: 9
+Temperature: 6.6298
+
+Current board: [7, 3, 8, 5, 7, 7, 7, 6]
+Current cost: 10
+Temperature: 6.5635
+
+Current board: [7, 3, 8, 5, 7, 7, 2, 6]
+Current cost: 7
+Temperature: 6.4979
+
+Current board: [7, 3, 6, 5, 7, 7, 2, 6]
+Current cost: 10
+Temperature: 6.4329
+
+Current board: [7, 3, 6, 5, 7, 6, 2, 6]
+Current cost: 9
+Temperature: 6.3686
+
+Current board: [7, 3, 6, 8, 7, 6, 2, 6]
+Current cost: 8
+Temperature: 6.3049
+
+Current board: [7, 3, 6, 2, 7, 6, 2, 6]
+Current cost: 8
+Temperature: 6.2419
+
+Current board: [7, 4, 6, 2, 7, 6, 2, 6]
+Current cost: 10
+Temperature: 6.1794
+
+Current board: [7, 4, 6, 1, 7, 6, 2, 6]
+Current cost: 7
+Temperature: 6.1176
+
+Current board: [7, 4, 6, 1, 7, 6, 2, 2]
+Current cost: 6
+Temperature: 6.0565
+
+Current board: [7, 4, 6, 1, 7, 6, 2, 2]
+Current cost: 6
+Temperature: 5.9959
+
+Current board: [7, 4, 1, 1, 7, 6, 2, 2]
+Current cost: 5
+Temperature: 5.9359
+
+Current board: [7, 5, 1, 1, 7, 6, 2, 2]
+Current cost: 4
+Temperature: 5.8766
+
+Current board: [7, 5, 1, 1, 7, 6, 2, 2]
+Current cost: 4
+Temperature: 5.8178
+
+Current board: [7, 5, 5, 1, 7, 6, 2, 2]
+Current cost: 6
+Temperature: 5.7596
+
+Current board: [7, 5, 5, 3, 7, 6, 2, 2]
+Current cost: 7
+Temperature: 5.702
+
+Current board: [7, 5, 5, 3, 6, 6, 2, 2]
+Current cost: 5
+Temperature: 5.645
+
+Current board: [7, 8, 5, 3, 6, 6, 2, 2]
+Current cost: 5
+Temperature: 5.5886
+
+Current board: [7, 8, 5, 8, 6, 6, 2, 2]
+Current cost: 7
+Temperature: 5.5327
+
+Current board: [7, 8, 5, 8, 6, 6, 5, 2]
+Current cost: 9
+Temperature: 5.4774
+
+Current board: [7, 8, 5, 8, 6, 6, 3, 2]
+Current cost: 8
+Temperature: 5.4226
+
+Current board: [3, 8, 5, 8, 6, 6, 3, 2]
+Current cost: 8
+Temperature: 5.3684
+
+Current board: [3, 6, 5, 8, 6, 6, 3, 2]
+Current cost: 9
+Temperature: 5.3147
+
+Current board: [3, 6, 5, 8, 3, 6, 3, 2]
+Current cost: 11
+Temperature: 5.2615
+
+Current board: [3, 6, 5, 7, 3, 6, 3, 2]
+Current cost: 9
+Temperature: 5.2089
+
+Current board: [3, 7, 5, 7, 3, 6, 3, 2]
+Current cost: 7
+Temperature: 5.1568
+
+Current board: [3, 7, 5, 7, 3, 6, 3, 6]
+Current cost: 8
+Temperature: 5.1053
+
+Current board: [3, 7, 5, 7, 3, 6, 3, 4]
+Current cost: 8
+Temperature: 5.0542
+
+Current board: [3, 7, 5, 7, 3, 8, 3, 4]
+Current cost: 9
+Temperature: 5.0037
+
+Current board: [6, 7, 5, 7, 3, 8, 3, 4]
+Current cost: 6
+Temperature: 4.9536
+
+Current board: [6, 3, 5, 7, 3, 8, 3, 4]
+Current cost: 6
+Temperature: 4.9041
+
+Current board: [6, 3, 1, 7, 3, 8, 3, 4]
+Current cost: 5
+Temperature: 4.855
+
+Current board: [6, 3, 1, 7, 3, 8, 3, 5]
+Current cost: 4
+Temperature: 4.8065
+
+Current board: [6, 3, 1, 7, 3, 8, 3, 5]
+Current cost: 4
+Temperature: 4.7584
+
+Current board: [6, 3, 5, 7, 3, 8, 3, 5]
+Current cost: 6
+Temperature: 4.7108
+
+Current board: [6, 3, 5, 7, 3, 8, 7, 5]
+Current cost: 6
+Temperature: 4.6637
+
+Current board: [1, 3, 5, 7, 3, 8, 7, 5]
+Current cost: 7
+Temperature: 4.6171
+
+Current board: [1, 3, 5, 7, 3, 8, 1, 5]
+Current cost: 7
+Temperature: 4.5709
+
+Current board: [1, 3, 5, 7, 3, 8, 1, 5]
+Current cost: 7
+Temperature: 4.5252
+
+Current board: [1, 3, 5, 7, 3, 8, 1, 6]
+Current cost: 8
+Temperature: 4.48
+
+Current board: [6, 3, 5, 7, 3, 8, 1, 6]
+Current cost: 8
+Temperature: 4.4352
+
+Current board: [2, 3, 5, 7, 3, 8, 1, 6]
+Current cost: 8
+Temperature: 4.3908
+
+Current board: [2, 3, 5, 7, 3, 8, 2, 6]
+Current cost: 7
+Temperature: 4.3469
+
+Current board: [1, 3, 5, 7, 3, 8, 2, 6]
+Current cost: 5
+Temperature: 4.3034
+
+Current board: [1, 3, 5, 7, 3, 8, 2, 6]
+Current cost: 5
+Temperature: 4.2604
+
+Current board: [1, 3, 5, 7, 3, 8, 5, 6]
+Current cost: 8
+Temperature: 4.2178
+
+Current board: [1, 3, 5, 7, 6, 8, 5, 6]
+Current cost: 7
+Temperature: 4.1756
+
+Current board: [1, 3, 5, 7, 5, 8, 5, 6]
+Current cost: 7
+Temperature: 4.1339
+
+Current board: [1, 3, 5, 7, 5, 8, 5, 6]
+Current cost: 7
+Temperature: 4.0925
+
+Current board: [1, 3, 5, 7, 5, 8, 5, 6]
+Current cost: 7
+Temperature: 4.0516
+
+Current board: [1, 3, 5, 7, 5, 8, 7, 6]
+Current cost: 9
+Temperature: 4.0111
+
+Current board: [1, 3, 5, 7, 5, 8, 5, 6]
+Current cost: 7
+Temperature: 3.971
+
+Current board: [1, 3, 5, 5, 5, 8, 5, 6]
+Current cost: 11
+Temperature: 3.9313
+
+Current board: [1, 3, 1, 5, 5, 8, 5, 6]
+Current cost: 10
+Temperature: 3.892
+
+Current board: [1, 3, 8, 5, 5, 8, 5, 6]
+Current cost: 8
+Temperature: 3.853
+
+Current board: [1, 3, 8, 5, 5, 8, 5, 6]
+Current cost: 8
+Temperature: 3.8145
+
+Current board: [1, 3, 7, 5, 5, 8, 5, 6]
+Current cost: 8
+Temperature: 3.7764
+
+Current board: [1, 3, 7, 8, 5, 8, 5, 6]
+Current cost: 8
+Temperature: 3.7386
+
+Current board: [1, 3, 7, 8, 5, 7, 5, 6]
+Current cost: 8
+Temperature: 3.7012
+
+Current board: [1, 2, 7, 8, 5, 7, 5, 6]
+Current cost: 9
+Temperature: 3.6642
+
+Current board: [1, 1, 7, 8, 5, 7, 5, 6]
+Current cost: 8
+Temperature: 3.6276
+
+Current board: [1, 1, 7, 8, 5, 2, 5, 6]
+Current cost: 7
+Temperature: 3.5913
+
+Current board: [1, 1, 7, 8, 5, 2, 5, 6]
+Current cost: 7
+Temperature: 3.5554
+
+Current board: [1, 1, 7, 8, 5, 2, 1, 6]
+Current cost: 7
+Temperature: 3.5198
+
+Current board: [1, 1, 7, 8, 7, 2, 1, 6]
+Current cost: 7
+Temperature: 3.4846
+
+Current board: [1, 1, 4, 8, 7, 2, 1, 6]
+Current cost: 5
+Temperature: 3.4498
+
+Current board: [1, 1, 4, 8, 7, 2, 1, 6]
+Current cost: 5
+Temperature: 3.4153
+
+Current board: [8, 1, 4, 8, 7, 2, 1, 6]
+Current cost: 4
+Temperature: 3.3811
+
+Current board: [8, 1, 4, 7, 7, 2, 1, 6]
+Current cost: 3
+Temperature: 3.3473
+
+Current board: [8, 8, 4, 7, 7, 2, 1, 6]
+Current cost: 3
+Temperature: 3.3138
+
+Current board: [8, 8, 4, 7, 7, 2, 1, 6]
+Current cost: 3
+Temperature: 3.2807
+
+Current board: [8, 8, 4, 7, 7, 2, 4, 6]
+Current cost: 4
+Temperature: 3.2479
+
+Current board: [8, 8, 4, 7, 7, 2, 4, 6]
+Current cost: 4
+Temperature: 3.2154
+
+Current board: [8, 8, 4, 7, 7, 2, 4, 6]
+Current cost: 4
+Temperature: 3.1833
+
+Current board: [8, 8, 4, 7, 7, 2, 4, 6]
+Current cost: 4
+Temperature: 3.1514
+
+Current board: [8, 8, 4, 7, 7, 2, 6, 6]
+Current cost: 3
+Temperature: 3.1199
+
+Current board: [8, 8, 4, 7, 7, 2, 6, 1]
+Current cost: 3
+Temperature: 3.0887
+
+Current board: [8, 8, 4, 4, 7, 2, 6, 1]
+Current cost: 4
+Temperature: 3.0578
+
+Current board: [8, 8, 4, 4, 7, 2, 6, 1]
+Current cost: 4
+Temperature: 3.0272
+
+Current board: [8, 6, 4, 4, 7, 2, 6, 1]
+Current cost: 6
+Temperature: 2.997
+
+Current board: [8, 6, 4, 4, 7, 2, 6, 1]
+Current cost: 6
+Temperature: 2.967
+
+Current board: [8, 6, 4, 4, 7, 2, 6, 1]
+Current cost: 6
+Temperature: 2.9373
+
+Current board: [8, 6, 4, 4, 7, 1, 6, 1]
+Current cost: 6
+Temperature: 2.908
+
+Current board: [8, 6, 4, 4, 7, 1, 6, 1]
+Current cost: 6
+Temperature: 2.8789
+
+Current board: [8, 6, 4, 4, 7, 1, 5, 1]
+Current cost: 6
+Temperature: 2.8501
+
+Current board: [8, 6, 4, 6, 7, 1, 5, 1]
+Current cost: 6
+Temperature: 2.8216
+
+Current board: [8, 6, 4, 6, 7, 1, 5, 1]
+Current cost: 6
+Temperature: 2.7934
+
+Current board: [6, 6, 4, 6, 7, 1, 5, 1]
+Current cost: 9
+Temperature: 2.7654
+
+Current board: [6, 6, 4, 6, 7, 1, 4, 1]
+Current cost: 9
+Temperature: 2.7378
+
+Current board: [6, 8, 4, 6, 7, 1, 4, 1]
+Current cost: 8
+Temperature: 2.7104
+
+Current board: [6, 8, 4, 6, 7, 1, 4, 3]
+Current cost: 9
+Temperature: 2.6833
+
+Current board: [6, 8, 5, 6, 7, 1, 4, 3]
+Current cost: 8
+Temperature: 2.6565
+
+Current board: [6, 8, 5, 1, 7, 1, 4, 3]
+Current cost: 6
+Temperature: 2.6299
+
+Current board: [6, 8, 5, 1, 4, 1, 4, 3]
+Current cost: 6
+Temperature: 2.6036
+
+Current board: [6, 8, 5, 1, 4, 1, 6, 3]
+Current cost: 5
+Temperature: 2.5776
+
+Current board: [6, 6, 5, 1, 4, 1, 6, 3]
+Current cost: 8
+Temperature: 2.5518
+
+Current board: [6, 6, 5, 1, 4, 1, 6, 2]
+Current cost: 7
+Temperature: 2.5263
+
+Current board: [6, 6, 5, 8, 4, 1, 6, 2]
+Current cost: 7
+Temperature: 2.501
+
+Current board: [6, 6, 5, 2, 4, 1, 6, 2]
+Current cost: 7
+Temperature: 2.476
+
+Current board: [6, 6, 3, 2, 4, 1, 6, 2]
+Current cost: 7
+Temperature: 2.4512
+
+Current board: [6, 6, 3, 2, 4, 8, 6, 2]
+Current cost: 6
+Temperature: 2.4267
+
+Current board: [6, 6, 3, 2, 4, 8, 2, 2]
+Current cost: 6
+Temperature: 2.4025
+
+Current board: [6, 6, 3, 5, 4, 8, 2, 2]
+Current cost: 5
+Temperature: 2.3784
+
+Current board: [6, 6, 3, 5, 5, 8, 2, 2]
+Current cost: 6
+Temperature: 2.3547
+
+Current board: [4, 6, 3, 5, 5, 8, 2, 2]
+Current cost: 5
+Temperature: 2.3311
+
+Current board: [4, 6, 3, 8, 5, 8, 2, 2]
+Current cost: 5
+Temperature: 2.3078
+
+Current board: [4, 6, 3, 8, 5, 8, 2, 2]
+Current cost: 5
+Temperature: 2.2847
+
+Current board: [4, 6, 3, 8, 5, 8, 2, 4]
+Current cost: 5
+Temperature: 2.2619
+
+Current board: [4, 3, 3, 8, 5, 8, 2, 4]
+Current cost: 6
+Temperature: 2.2393
+
+Current board: [4, 3, 3, 8, 5, 8, 7, 4]
+Current cost: 9
+Temperature: 2.2169
+
+Current board: [2, 3, 3, 8, 5, 8, 7, 4]
+Current cost: 8
+Temperature: 2.1947
+
+Current board: [2, 3, 3, 8, 5, 8, 5, 4]
+Current cost: 8
+Temperature: 2.1727
+
+Current board: [2, 3, 3, 8, 5, 8, 1, 4]
+Current cost: 5
+Temperature: 2.151
+
+Current board: [2, 3, 3, 8, 5, 8, 6, 4]
+Current cost: 5
+Temperature: 2.1295
+
+Current board: [2, 3, 3, 8, 5, 8, 6, 4]
+Current cost: 5
+Temperature: 2.1082
+
+Current board: [2, 3, 3, 8, 5, 8, 6, 5]
+Current cost: 6
+Temperature: 2.0871
+
+Current board: [6, 3, 3, 8, 5, 8, 6, 5]
+Current cost: 6
+Temperature: 2.0663
+
+Current board: [6, 3, 3, 8, 5, 8, 6, 5]
+Current cost: 6
+Temperature: 2.0456
+
+Current board: [6, 3, 3, 7, 5, 8, 6, 5]
+Current cost: 5
+Temperature: 2.0251
+
+Current board: [6, 3, 7, 7, 5, 8, 6, 5]
+Current cost: 5
+Temperature: 2.0049
+
+Current board: [7, 3, 7, 7, 5, 8, 6, 5]
+Current cost: 6
+Temperature: 1.9848
+
+Current board: [7, 3, 7, 7, 5, 8, 3, 5]
+Current cost: 8
+Temperature: 1.965
+
+Current board: [7, 3, 7, 7, 5, 8, 3, 8]
+Current cost: 9
+Temperature: 1.9453
+
+Current board: [7, 3, 7, 7, 5, 8, 3, 8]
+Current cost: 9
+Temperature: 1.9259
+
+Current board: [2, 3, 7, 7, 5, 8, 3, 8]
+Current cost: 8
+Temperature: 1.9066
+
+Current board: [5, 3, 7, 7, 5, 8, 3, 8]
+Current cost: 9
+Temperature: 1.8876
+
+Current board: [5, 3, 7, 7, 5, 8, 3, 5]
+Current cost: 9
+Temperature: 1.8687
+
+Current board: [5, 3, 7, 7, 5, 8, 3, 6]
+Current cost: 8
+Temperature: 1.85
+
+Current board: [7, 3, 7, 7, 5, 8, 3, 6]
+Current cost: 8
+Temperature: 1.8315
+
+Current board: [7, 3, 8, 7, 5, 8, 3, 6]
+Current cost: 6
+Temperature: 1.8132
+
+Current board: [7, 3, 8, 7, 5, 8, 3, 7]
+Current cost: 7
+Temperature: 1.7951
+
+Current board: [7, 3, 4, 7, 5, 8, 3, 7]
+Current cost: 6
+Temperature: 1.7771
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 7]
+Current cost: 5
+Temperature: 1.7593
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 7]
+Current cost: 5
+Temperature: 1.7417
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 7]
+Current cost: 5
+Temperature: 1.7243
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 7]
+Current cost: 5
+Temperature: 1.7071
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 3]
+Current cost: 6
+Temperature: 1.69
+
+Current board: [7, 3, 4, 1, 5, 8, 3, 3]
+Current cost: 6
+Temperature: 1.6731
+
+Current board: [7, 3, 4, 1, 2, 8, 3, 3]
+Current cost: 7
+Temperature: 1.6564
+
+Current board: [7, 3, 4, 1, 2, 6, 3, 3]
+Current cost: 7
+Temperature: 1.6398
+
+Current board: [7, 3, 4, 1, 2, 6, 5, 3]
+Current cost: 6
+Temperature: 1.6234
+
+Current board: [7, 3, 8, 1, 2, 6, 5, 3]
+Current cost: 5
+Temperature: 1.6072
+
+Current board: [7, 3, 7, 1, 2, 6, 5, 3]
+Current cost: 5
+Temperature: 1.5911
+
+Current board: [7, 3, 7, 1, 2, 6, 5, 3]
+Current cost: 5
+Temperature: 1.5752
+
+Current board: [7, 3, 7, 1, 4, 6, 5, 3]
+Current cost: 4
+Temperature: 1.5594
+
+Current board: [7, 5, 7, 1, 4, 6, 5, 3]
+Current cost: 3
+Temperature: 1.5439
+
+Current board: [7, 5, 7, 1, 4, 6, 5, 3]
+Current cost: 3
+Temperature: 1.5284
+
+Current board: [7, 3, 7, 1, 4, 6, 5, 3]
+Current cost: 4
+Temperature: 1.5131
+
+Current board: [7, 3, 7, 3, 4, 6, 5, 3]
+Current cost: 6
+Temperature: 1.498
+
+Current board: [7, 2, 7, 3, 4, 6, 5, 3]
+Current cost: 5
+Temperature: 1.483
+
+Current board: [7, 2, 4, 3, 4, 6, 5, 3]
+Current cost: 6
+Temperature: 1.4682
+
+Current board: [7, 2, 4, 3, 4, 6, 5, 3]
+Current cost: 6
+Temperature: 1.4535
+
+Current board: [7, 2, 4, 3, 4, 1, 5, 3]
+Current cost: 7
+Temperature: 1.439
+
+Current board: [7, 2, 4, 3, 4, 1, 5, 3]
+Current cost: 7
+Temperature: 1.4246
+
+Current board: [7, 2, 4, 3, 4, 1, 5, 3]
+Current cost: 7
+Temperature: 1.4103
+
+Current board: [7, 2, 4, 3, 5, 1, 5, 3]
+Current cost: 7
+Temperature: 1.3962
+
+Current board: [7, 2, 4, 3, 5, 1, 5, 3]
+Current cost: 7
+Temperature: 1.3823
+
+Current board: [2, 2, 4, 3, 5, 1, 5, 3]
+Current cost: 9
+Temperature: 1.3684
+
+Current board: [2, 2, 4, 1, 5, 1, 5, 3]
+Current cost: 7
+Temperature: 1.3548
+
+Current board: [2, 2, 1, 1, 5, 1, 5, 3]
+Current cost: 9
+Temperature: 1.3412
+
+Current board: [2, 2, 1, 1, 5, 1, 5, 4]
+Current cost: 9
+Temperature: 1.3278
+
+Current board: [2, 2, 2, 1, 5, 1, 5, 4]
+Current cost: 8
+Temperature: 1.3145
+
+Current board: [2, 2, 2, 1, 5, 1, 4, 4]
+Current cost: 8
+Temperature: 1.3014
+
+Current board: [2, 2, 2, 1, 5, 1, 4, 4]
+Current cost: 8
+Temperature: 1.2884
+
+Current board: [2, 2, 2, 1, 5, 1, 6, 4]
+Current cost: 7
+Temperature: 1.2755
+
+Current board: [2, 4, 2, 1, 5, 1, 6, 4]
+Current cost: 5
+Temperature: 1.2627
+
+Current board: [7, 4, 2, 1, 5, 1, 6, 4]
+Current cost: 4
+Temperature: 1.2501
+
+Current board: [7, 4, 2, 1, 5, 1, 6, 4]
+Current cost: 4
+Temperature: 1.2376
+
+Current board: [7, 4, 5, 1, 5, 1, 6, 4]
+Current cost: 5
+Temperature: 1.2252
+
+Current board: [7, 4, 5, 1, 5, 1, 6, 3]
+Current cost: 5
+Temperature: 1.213
+
+Current board: [7, 4, 5, 2, 5, 1, 6, 3]
+Current cost: 5
+Temperature: 1.2008
+
+Current board: [7, 4, 5, 2, 5, 1, 6, 3]
+Current cost: 5
+Temperature: 1.1888
+
+Current board: [7, 4, 2, 2, 5, 1, 6, 3]
+Current cost: 4
+Temperature: 1.1769
+
+Current board: [7, 4, 2, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.1652
+
+Current board: [7, 4, 7, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.1535
+
+Current board: [7, 4, 7, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.142
+
+Current board: [7, 4, 7, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.1306
+
+Current board: [7, 4, 7, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.1193
+
+Current board: [7, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 4
+Temperature: 1.1081
+
+Current board: [7, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 4
+Temperature: 1.097
+
+Current board: [8, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.086
+
+Current board: [8, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.0752
+
+Current board: [8, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.0644
+
+Current board: [8, 4, 8, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.0538
+
+Current board: [8, 5, 8, 2, 5, 6, 6, 3]
+Current cost: 5
+Temperature: 1.0432
+
+Current board: [8, 5, 8, 2, 5, 6, 4, 3]
+Current cost: 6
+Temperature: 1.0328
+
+Current board: [8, 5, 8, 2, 5, 6, 4, 3]
+Current cost: 6
+Temperature: 1.0225
+
+Current board: [8, 5, 8, 2, 5, 6, 2, 3]
+Current cost: 7
+Temperature: 1.0122
+
+Current board: [8, 1, 8, 2, 5, 6, 2, 3]
+Current cost: 6
+Temperature: 1.0021
+
+Current board: [8, 1, 8, 2, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.9921
+
+Current board: [8, 1, 8, 2, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.9822
+
+Current board: [8, 1, 8, 2, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.9724
+
+Current board: [8, 1, 1, 2, 5, 6, 2, 7]
+Current cost: 6
+Temperature: 0.9626
+
+Current board: [8, 1, 1, 7, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.953
+
+Current board: [8, 1, 1, 7, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.9435
+
+Current board: [4, 1, 1, 7, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.934
+
+Current board: [3, 1, 1, 7, 5, 6, 2, 7]
+Current cost: 5
+Temperature: 0.9247
+
+Current board: [3, 3, 1, 7, 5, 6, 2, 7]
+Current cost: 4
+Temperature: 0.9155
+
+Current board: [3, 3, 1, 7, 5, 6, 2, 7]
+Current cost: 4
+Temperature: 0.9063
+
+Current board: [3, 6, 1, 7, 5, 6, 2, 7]
+Current cost: 4
+Temperature: 0.8972
+
+Current board: [3, 6, 1, 7, 5, 1, 2, 7]
+Current cost: 4
+Temperature: 0.8883
+
+Current board: [3, 6, 1, 7, 5, 2, 2, 7]
+Current cost: 4
+Temperature: 0.8794
+
+Current board: [3, 6, 1, 7, 5, 2, 2, 7]
+Current cost: 4
+Temperature: 0.8706
+
+Current board: [3, 6, 1, 7, 5, 2, 8, 7]
+Current cost: 4
+Temperature: 0.8619
+
+Current board: [3, 6, 1, 7, 5, 2, 8, 7]
+Current cost: 4
+Temperature: 0.8533
+
+Current board: [3, 6, 1, 7, 5, 2, 8, 8]
+Current cost: 4
+Temperature: 0.8447
+
+Current board: [3, 6, 1, 7, 5, 2, 8, 8]
+Current cost: 4
+Temperature: 0.8363
+
+Current board: [3, 6, 1, 7, 5, 2, 4, 8]
+Current cost: 4
+Temperature: 0.8279
+
+Current board: [3, 6, 1, 7, 5, 2, 4, 8]
+Current cost: 4
+Temperature: 0.8196
+
+Current board: [3, 6, 1, 7, 5, 2, 4, 8]
+Current cost: 4
+Temperature: 0.8114
+
+Current board: [3, 6, 1, 7, 5, 6, 4, 8]
+Current cost: 6
+Temperature: 0.8033
+
+Current board: [3, 6, 4, 7, 5, 6, 4, 8]
+Current cost: 6
+Temperature: 0.7953
+
+Current board: [3, 6, 4, 2, 5, 6, 4, 8]
+Current cost: 5
+Temperature: 0.7873
+
+Current board: [3, 6, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7795
+
+Current board: [3, 6, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7717
+
+Current board: [3, 6, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.764
+
+Current board: [3, 1, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7563
+
+Current board: [3, 1, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7488
+
+Current board: [3, 8, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7413
+
+Current board: [3, 8, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7339
+
+Current board: [3, 8, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7265
+
+Current board: [3, 8, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7193
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7121
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.7049
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.6979
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.6909
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.684
+
+Current board: [3, 7, 4, 2, 5, 8, 4, 7]
+Current cost: 3
+Temperature: 0.6772
+
+Current board: [3, 7, 4, 2, 5, 6, 4, 7]
+Current cost: 3
+Temperature: 0.6704
+
+Current board: [3, 7, 4, 2, 5, 6, 1, 7]
+Current cost: 2
+Temperature: 0.6637
+
+Current board: [3, 7, 4, 7, 5, 6, 1, 7]
+Current cost: 4
+Temperature: 0.657
+
+Current board: [3, 7, 4, 7, 5, 6, 1, 2]
+Current cost: 4
+Temperature: 0.6505
+
+Current board: [3, 7, 4, 7, 5, 6, 2, 2]
+Current cost: 5
+Temperature: 0.644
+
+Current board: [3, 7, 4, 7, 5, 6, 2, 5]
+Current cost: 4
+Temperature: 0.6375
+
+Current board: [3, 7, 4, 7, 5, 2, 2, 5]
+Current cost: 4
+Temperature: 0.6312
+
+Current board: [3, 7, 4, 7, 5, 2, 2, 5]
+Current cost: 4
+Temperature: 0.6248
+
+Current board: [3, 7, 4, 7, 5, 2, 2, 5]
+Current cost: 4
+Temperature: 0.6186
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.6124
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.6063
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.6002
+
+Current board: [3, 7, 4, 7, 5, 2, 1, 5]
+Current cost: 3
+Temperature: 0.5942
+
+Current board: [3, 7, 4, 7, 5, 2, 1, 5]
+Current cost: 3
+Temperature: 0.5883
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5824
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5766
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5708
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5651
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5594
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5539
+
+Current board: [3, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 3
+Temperature: 0.5483
+
+Current board: [1, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 4
+Temperature: 0.5428
+
+Current board: [1, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 4
+Temperature: 0.5374
+
+Current board: [1, 7, 4, 7, 5, 2, 8, 5]
+Current cost: 4
+Temperature: 0.532
+
+Current board: [1, 7, 4, 7, 2, 2, 8, 5]
+Current cost: 5
+Temperature: 0.5267
+
+Current board: [1, 8, 4, 7, 2, 2, 8, 5]
+Current cost: 5
+Temperature: 0.5214
+
+Current board: [1, 8, 4, 7, 2, 2, 6, 5]
+Current cost: 4
+Temperature: 0.5162
+
+Current board: [8, 8, 4, 7, 2, 2, 6, 5]
+Current cost: 5
+Temperature: 0.5111
+
+Current board: [8, 8, 4, 7, 2, 2, 6, 5]
+Current cost: 5
+Temperature: 0.506
+
+Current board: [8, 8, 4, 7, 2, 2, 6, 5]
+Current cost: 5
+Temperature: 0.5009
+
+Current board: [8, 8, 4, 7, 2, 2, 6, 5]
+Current cost: 5
+Temperature: 0.4959
+
+Current board: [8, 8, 1, 7, 2, 2, 6, 5]
+Current cost: 4
+Temperature: 0.4909
+
+Current board: [5, 8, 1, 7, 2, 2, 6, 5]
+Current cost: 4
+Temperature: 0.486
+
+Current board: [4, 8, 1, 7, 2, 2, 6, 5]
+Current cost: 4
+Temperature: 0.4812
+
+Current board: [4, 8, 1, 7, 2, 2, 7, 5]
+Current cost: 4
+Temperature: 0.4763
+
+Current board: [4, 8, 1, 5, 2, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4716
+
+Current board: [4, 8, 1, 5, 2, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4669
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4622
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4576
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.453
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4485
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.444
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4395
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4352
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4308
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4265
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4222
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.418
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4138
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4097
+
+Current board: [4, 8, 1, 5, 3, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4056
+
+Current board: [4, 8, 1, 5, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.4015
+
+Current board: [4, 8, 1, 5, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3975
+
+Current board: [4, 8, 1, 5, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3935
+
+Current board: [4, 8, 1, 5, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3896
+
+Current board: [4, 8, 1, 5, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3857
+
+Current board: [4, 8, 1, 7, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3819
+
+Current board: [4, 8, 1, 7, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.378
+
+Current board: [4, 8, 1, 7, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3743
+
+Current board: [4, 8, 1, 7, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3705
+
+Current board: [4, 8, 1, 7, 4, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3668
+
+Current board: [4, 8, 1, 7, 6, 2, 7, 5]
+Current cost: 3
+Temperature: 0.3631
+
+Current board: [4, 8, 1, 3, 6, 2, 7, 5]
+Current cost: 0
+Temperature: 0.3595
+
+Solution found
+Final board: [4, 8, 1, 3, 6, 2, 7, 5]
+Final cost: 0

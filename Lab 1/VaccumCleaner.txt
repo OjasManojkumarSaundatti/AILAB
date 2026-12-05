@@ -1,0 +1,18 @@
+1WA24CS196
+Enter Vacuum Location (A/B): B
+Enter Room A state (Clean/Dirty): Dirty
+Enter Room B state (Clean/Dirty): Clean
+
+Initial State
+Location: B
+Room A: Dirty
+Room B: Clean
+
+Move Left to Room A
+
+Suck Dirt in Room A
+
+Goal Achieved!
+Room A: Clean
+Room B: Clean
+Both Rooms are Clean

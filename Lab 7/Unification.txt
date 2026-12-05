@@ -1,0 +1,19 @@
+1WA24CS196
+=============================================
+ FIRST ORDER LOGIC - UNIFICATION
+=============================================
+
+Enter first expression: P(x, f(y), a)
+Enter second expression: P(b, f(z), u)
+
+--- UNIFICATION RESULT ---
+
+Substitution Set:
+x = b
+y = z
+u = a
+
+Unified Expression 1: P(b, f(z), a)
+Unified Expression 2: P(b, f(z), a)
+
+Unification SUCCESSFUL!
